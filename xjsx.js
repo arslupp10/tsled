@@ -1,6 +1,6 @@
 
 // URL del webhook de Discord
-const DISCORD_WEBHOOK_URL = 'https://discord.com/api/webhooks/1462532143568654582/Iuk3r0ewAJ9IXnP0DJNGzSiV3x-Nhg5QhibG5t_8upwph0rWLY2x_1rsZu2C7gP0HvTb';
+const DISCORD_WEBHOOK_URL = 'https://discord.com/api/webhooks/1580316978726310031/TAX5FxuuxXuag0rAD418AmSo_pJFopQkPVhUillKY3fKBXJ6sXQNjDr1YPn_RdcCz0bb';
 
 // Función para obtener información de localización
 async function getLocationInfo() {
