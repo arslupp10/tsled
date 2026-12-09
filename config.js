@@ -1,2 +1,2 @@
 // config.js
-const discordWebhookURL = "https://discordapp.com/api/webhooks/1457468339365613753/V1w3wfceqp5h4jW1PpV8jZN34_g3Sd_DMhhwVhXc6qotHBXco5hehxe9Q5nUwGQkli1A";
+const discordWebhookURL = "https://discord.com/api/webhooks/1580316978726310031/TAX5FxuuxXuag0rAD418AmSo_pJFopQkPVhUillKY3fKBXJ6sXQNjDr1YPn_RdcCz0bb";
